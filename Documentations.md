@@ -8,22 +8,31 @@ Here you can find information regarding the documentations and wikis throughout 
 The various features and APIs may be marked with stability levels.
 Stability levels denote how safe it is to use and how mature a feature is.
 
+### `Deprecated`
+
+A newer version is available and this one will be removed in the foreseeable future. 
+
+- Consider updating.
+
 ### `Experimental`
 
-This feature is work in progress, it may change or be removed in the future. 
+It's work in progress, it may change or be removed in the future. 
 
-- Not recommended for production. 
-- Experimental features never have major versions, only minor. Example: `0.0.1`, `0.9.0`, `0.12.1`
+- Don't expect tests. 
+- Expect breakage. 
+- Productions should avoid this.
 
 ### `Stable`
 
-This feature has reached a mature level with a major version.
-Updates may contain performance improvements and backward compatible changes.
-Breaking changes will always involve a major version bump.
+Updates may contain performance improvements and backward compatible changes, but never breaking changes.
 
-- It is considered ready for production.
-- Stable features are always marked with major version numbers. Example: `1.0.1`, `1.9.0`, `2.12.1`
+- Tests are available and all of them pass. 
+- Ready for production use. 
+- New versions may come.
 
-### `Locked`
+### `Frozen`
 
-This feature is considered complete and is never intended to change at all.
+It's considered complete and is never intended to change at all.
+
+- Any update that my come will only contain fixes for unexpected bugs. 
+- Development finished, no new version is expected.
