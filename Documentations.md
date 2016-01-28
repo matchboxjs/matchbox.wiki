@@ -1,6 +1,3 @@
-About documentations
-===
-
 Here you can find information regarding the documentations and wikis throughout the matchbox project.
 
 ## Stability levels
