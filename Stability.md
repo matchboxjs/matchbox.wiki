@@ -5,7 +5,7 @@ Stability levels denote how safe it is to use and how mature a feature is.
 
 #### Deprecated
 
-[![stability](https://img.shields.io/badge/stability-depricated-lightgray.svg)]()
+[![stability](https://img.shields.io/badge/stability-depricated-lightgray.svg)](https://github.com/matchboxjs/matchbox/wiki/Stability)
 
 A newer version is available and this one will be removed in the foreseeable future. 
 
@@ -13,7 +13,7 @@ A newer version is available and this one will be removed in the foreseeable fut
 
 #### Experimental
 
-[![stability](https://img.shields.io/badge/stability-experimental-orange.svg)]()
+[![stability](https://img.shields.io/badge/stability-experimental-orange.svg)](https://github.com/matchboxjs/matchbox/wiki/Stability)
 
 Work in progress, it may change or be removed in the future. 
 
@@ -23,7 +23,7 @@ Work in progress, it may change or be removed in the future.
 
 #### Stable
 
-[![stability](https://img.shields.io/badge/stability-stable-green.svg)]()
+[![stability](https://img.shields.io/badge/stability-stable-green.svg)](https://github.com/matchboxjs/matchbox/wiki/Stability)
 
 Updates may contain performance improvements and backward compatible changes, but never breaking changes.
 API may be extended.
@@ -34,7 +34,7 @@ API may be extended.
 
 #### Frozen
 
-[![stability](https://img.shields.io/badge/stability-frozen-blue.svg)]()
+[![stability](https://img.shields.io/badge/stability-frozen-blue.svg)](https://github.com/matchboxjs/matchbox/wiki/Stability)
 
 It's considered complete and is never intended to change at all.
 API is not intended to change from this point.
