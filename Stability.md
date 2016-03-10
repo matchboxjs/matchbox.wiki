@@ -5,7 +5,7 @@ Stability levels denote how safe it is to use and how mature a feature is.
 
 #### Deprecated
 
-[![stability](https://img.shields.io/badge/stability-depricated-lightgray.svg)](https://github.com/matchboxjs/matchbox/wiki/Stability)
+[![stability](https://img.shields.io/badge/stability-deprecated-lightgray.svg)](https://github.com/matchboxjs/matchbox/wiki/Stability)
 
 A newer version is available and this one will be removed in the foreseeable future. 
 
